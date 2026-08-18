@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/ydmitry-mcp-tools-cookbook-badge.png)](https://mseep.ai/app/ydmitry-mcp-tools-cookbook)
+
 # MCP Tools Cookbook
 
 A comprehensive collection of Model Context Protocol (MCP) tool patterns and recipes. This cookbook demonstrates various MCP design patterns that you can use as building blocks for your own AI-powered applications.
